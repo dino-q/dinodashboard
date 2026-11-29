@@ -5,8 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DinoDashboard</title>
 
-  <!-- Favicon (swap filename to try: dino-d / dino-terminal / dino-cursor / dino-bracket) -->
-  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon/dino-d.svg') }}">
+  <!-- App 圖示（2026-11-29 定案：等角立體 D 形控制台，米白滿版底）。
+       Android 加到主畫面讀 manifest.json 的 PNG＋maskable；iPhone 讀 apple-touch-icon。舊的 dino-*.svg 已不使用。 -->
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon/dino-dashboard-32.png') }}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ url_for('static', filename='favicon/dino-dashboard-48.png') }}">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ url_for('static', filename='favicon/dino-dashboard-192.png') }}">
+  <link rel="apple-touch-icon" href="{{ url_for('static', filename='favicon/apple-touch-icon.png') }}">
+  <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
