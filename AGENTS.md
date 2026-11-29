@@ -82,4 +82,6 @@ Canvas 畫 3D 粒子球、跟隨滑鼠/觸控。桌機用「連續鄰近場」�
 
 ## 設計系統
 
+App 圖示（手機主畫面、電腦分頁）的尺寸、背景、去背腳本、改版步驟見 `docs/APP_ICON.md`：手機用米白滿版底、分頁用透明底撐滿，兩者不可混用；改圖一律換新檔名。
+
 Dark mode first（Slate-900 + Indigo accent），Light mode 透過 `data-theme="light"` 切；全域 design tokens 在 CSS 頂端 `:root { --primary / --text / --border / ... }`，8px spacing grid，Lucide SVG icons（不用 emoji）。
