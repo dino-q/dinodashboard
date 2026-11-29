@@ -7,9 +7,11 @@
 
   <!-- App 圖示（2026-11-29 定案：等角立體 D 形控制台，米白滿版底）。
        Android 加到主畫面讀 manifest.json 的 PNG＋maskable；iPhone 讀 apple-touch-icon。舊的 dino-*.svg 已不使用。 -->
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon/dino-dashboard-32.png') }}">
-  <link rel="icon" type="image/png" sizes="48x48" href="{{ url_for('static', filename='favicon/dino-dashboard-48.png') }}">
-  <link rel="icon" type="image/png" sizes="192x192" href="{{ url_for('static', filename='favicon/dino-dashboard-v3-192.png') }}">
+  <!-- 分頁小圖示：透明底、圖案撐滿（不用手機版那張留白很多的米白底圖，否則分頁會出現灰方塊、圖太小） -->
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='favicon/dino-dashboard-tab-v4-16.png') }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon/dino-dashboard-tab-v4-32.png') }}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ url_for('static', filename='favicon/dino-dashboard-tab-v4-48.png') }}">
+  <link rel="icon" type="image/png" sizes="96x96" href="{{ url_for('static', filename='favicon/dino-dashboard-tab-v4-96.png') }}">
   <link rel="apple-touch-icon" href="{{ url_for('static', filename='favicon/apple-touch-icon-v3.png') }}">
   <!-- 圖示改版時：圖檔改新檔名＋這裡的 v 加一，否則手機 Chrome 會沿用舊圖 -->
   <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}?v=3">
