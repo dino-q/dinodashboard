@@ -7,8 +7,8 @@
   "background_color": "#F6EFE4",
   "theme_color": "#0F172A",
   "icons": [
-    { "src": "/static/favicon/dino-dashboard-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/static/favicon/dino-dashboard-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/static/favicon/dino-dashboard-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "/static/favicon/dino-dashboard-v3-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/static/favicon/dino-dashboard-v3-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/static/favicon/dino-dashboard-v3-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

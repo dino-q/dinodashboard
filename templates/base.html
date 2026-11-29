@@ -9,9 +9,10 @@
        Android 加到主畫面讀 manifest.json 的 PNG＋maskable；iPhone 讀 apple-touch-icon。舊的 dino-*.svg 已不使用。 -->
   <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon/dino-dashboard-32.png') }}">
   <link rel="icon" type="image/png" sizes="48x48" href="{{ url_for('static', filename='favicon/dino-dashboard-48.png') }}">
-  <link rel="icon" type="image/png" sizes="192x192" href="{{ url_for('static', filename='favicon/dino-dashboard-192.png') }}">
-  <link rel="apple-touch-icon" href="{{ url_for('static', filename='favicon/apple-touch-icon.png') }}">
-  <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ url_for('static', filename='favicon/dino-dashboard-v3-192.png') }}">
+  <link rel="apple-touch-icon" href="{{ url_for('static', filename='favicon/apple-touch-icon-v3.png') }}">
+  <!-- 圖示改版時：圖檔改新檔名＋這裡的 v 加一，否則手機 Chrome 會沿用舊圖 -->
+  <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}?v=3">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
